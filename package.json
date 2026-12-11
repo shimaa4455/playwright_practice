@@ -16,6 +16,6 @@
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "1.65.1",
-    "dotenv": "18.0.10"
+    "dotenv": "^18.0.10"
   }
 }
